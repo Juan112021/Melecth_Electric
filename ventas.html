@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ventas | Melecth Electric - Suministros Industriales</title>
+<link href="images/M BLANCO.png" rel="icon" type="image/png"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#f9f9fc",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#dadadc",
+                        "on-secondary-fixed-variant": "#373d92",
+                        "surface-container-low": "#f3f3f6",
+                        "on-primary-fixed": "#001159",
+                        "primary-container": "#0033cc",
+                        "primary": "#002294",
+                        "inverse-surface": "#2f3133",
+                        "outline-variant": "#c4c5d8",
+                        "on-error": "#ffffff",
+                        "outline": "#747687",
+                        "primary-fixed-dim": "#bac3ff",
+                        "background": "#f9f9fc",
+                        "surface-container-high": "#e8e8ea",
+                        "on-tertiary-fixed": "#2e1500",
+                        "on-surface-variant": "#444655",
+                        "surface-container-highest": "#e2e2e5",
+                        "on-tertiary-container": "#ffa451",
+                        "surface-container": "#eeeef0",
+                        "on-tertiary-fixed-variant": "#6d3a00",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed-dim": "#ffb77a",
+                        "primary-fixed": "#dee1ff",
+                        "on-background": "#1a1c1e",
+                        "tertiary-container": "#713c00",
+                        "tertiary": "#502900",
+                        "on-secondary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed-variant": "#0031c5",
+                        "on-secondary-fixed": "#030568",
+                        "surface-variant": "#e2e2e5",
+                        "secondary": "#5056ac",
+                        "on-primary-container": "#a8b5ff",
+                        "tertiary-fixed": "#ffdcc2",
+                        "secondary-fixed-dim": "#bfc2ff",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-primary": "#bac3ff",
+                        "on-secondary-container": "#30358b",
+                        "surface-tint": "#2c4de1",
+                        "secondary-fixed": "#e0e0ff",
+                        "error-container": "#ffdad6",
+                        "on-tertiary": "#ffffff",
+                        "inverse-on-surface": "#f0f0f3",
+                        "industrial-navy": "#000066",
+                        "industrial-blue": "#0033cc",
+                        "industrial-orange": "#ff9933"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "hanken": ["Hanken Grotesk", "sans-serif"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Hanken Grotesk', sans-serif;
+        }
+        .tech-grid {
+            background-image: 
+                linear-gradient(to right, rgba(0, 51, 204, 0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(0, 51, 204, 0.05) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+        .tech-grid-fine {
+            background-image: 
+                linear-gradient(to right, rgba(0, 51, 204, 0.02) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(0, 51, 204, 0.02) 1px, transparent 1px);
+            background-size: 8px 8px;
+        }
+        .glass-header {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border-bottom: 3px solid #0033cc;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: clamp(3rem, 15vw, 5rem) !important;
+            }
+            p {
+                font-size: 1rem !important;
+                margin-bottom: 3rem !important;
+            }
+            .animate-fade-in-up .text-8xl {
+                font-size: 80px; /* Placeholder if needed */
+            }
+            footer {
+                position: relative !important;
+                padding: 2.5rem 1.5rem !important;
+            }
+            footer .flex-col {
+                gap: 2rem !important;
+            }
+            footer nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 1.5rem !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-surface-bright text-industrial-navy antialiased overflow-x-hidden">
+<!-- Technical Background Layers -->
+<div class="fixed inset-0 tech-grid pointer-events-none z-0"></div>
+<div class="fixed inset-0 tech-grid-fine pointer-events-none z-0"></div>
+<header class="fixed top-0 w-full z-50 flex justify-center items-center py-6">
+    <div class="glass-header px-12 py-4 flex flex-col items-center transition-all duration-300 hover:shadow-lg">
+        <a class="flex flex-col items-center" href="index.html">
+            <img alt="Melecth Electric Logo" class="h-10 mb-1 brightness-0" src="images/logo-blanco.png">
+            <div class="h-[2px] w-12 bg-industrial-orange mt-2"></div>
+        </a>
+    </div>
+</header>
+<main class="relative z-10 min-h-screen flex items-center justify-center px-6 pt-20 pb-32">
+    <div class="max-w-4xl w-full text-center">
+        <!-- Icon with Engineering feel -->
+        <div class="relative inline-block mb-12 animate-fade-in-up">
+            <div class="absolute -inset-4 border border-industrial-blue/20 rounded-full animate-spin-slow"
+                style="animation-duration: 15s;"></div>
+            <div class="absolute -inset-8 border border-industrial-orange/10 rounded-full animate-spin-reverse-slow"
+                style="animation-duration: 20s;"></div>
+            <span class="material-symbols-outlined text-industrial-orange text-8xl relative z-10">shopping_cart</span>
+        </div>
+        <h1
+            class="text-6xl md:text-8xl font-black tracking-tighter mb-6 uppercase animate-fade-in-up delay-100 flex justify-center items-center gap-2">
+            Ventas<span class="text-industrial-orange">.</span>
+            <span class="hidden md:block w-24 h-[1px] bg-industrial-blue/30 ml-4"></span>
+        </h1>
+        <p
+            class="text-lg md:text-xl text-on-surface-variant font-medium max-w-2xl mx-auto leading-relaxed mb-16 animate-fade-in-up delay-200">
+            Estamos preparando nuestro catálogo digital de suministros industriales de precisión. Próximamente encontrará
+            aquí los mejores equipos para su infraestructura eléctrica.
+        </p>
+        <div class="flex flex-col md:flex-row gap-6 justify-center items-center animate-fade-in-up delay-300">
+            <a class="group relative overflow-hidden bg-industrial-navy text-white px-10 py-4 font-bold uppercase tracking-widest transition-all duration-300 shadow-md hover:shadow-xl hover:-translate-y-1 flex items-center gap-3"
+                href="index.html">
+                <span
+                    class="material-symbols-outlined text-industrial-orange transition-transform duration-300 group-hover:-translate-x-1">arrow_back</span>
+                <span class="relative z-10">Volver al Inicio</span>
+                <div class="absolute inset-0 bg-industrial-blue opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                </div>
+            </a>
+            <a class="group border-2 border-industrial-navy text-industrial-navy px-10 py-[14px] font-bold uppercase tracking-widest hover:bg-industrial-navy hover:text-white transition-all duration-500 flex items-center gap-3"
+                href="servicios.html">
+                Observar Servicios
+                <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">engineering</span>
+            </a>
+        </div>
+        <!-- Precision indicators -->
+        <div class="mt-24 flex justify-between items-center max-w-xs mx-auto opacity-20 pointer-events-none">
+            <div class="w-12 h-[1px] bg-industrial-navy"></div>
+            <div class="text-[10px] font-bold tracking-[0.2em]">PRECISIÓN INDUSTRIAL</div>
+            <div class="w-12 h-[1px] bg-industrial-navy"></div>
+        </div>
+    </div>
+</main>
+<footer
+    class="fixed bottom-0 w-full py-6 text-center border-t border-outline-variant bg-white/80 backdrop-blur-md z-20">
+    <div class="max-w-7xl mx-auto px-12 flex flex-col md:flex-row justify-between items-center gap-6">
+        <div class="flex items-center gap-6">
+            <img src="images/logo-blanco.png" alt="Logo" class="h-6 brightness-0 opacity-80">
+            <div class="h-4 w-[1px] bg-gray-300 hidden md:inline"></div>
+            <p class="font-bold text-[10px] text-outline uppercase tracking-[0.3em]">
+                © <span id="year"></span> MELECTH ELECTRIC. TODOS LOS DERECHOS RESERVADOS.
+            </p>
+        </div>
+        <nav class="flex gap-10">
+            <a href="index.html" class="text-industrial-navy font-bold text-[10px] uppercase tracking-widest hover:text-industrial-orange transition-all">Inicio</a>
+            <a href="servicios.html" class="text-industrial-navy font-bold text-[10px] uppercase tracking-widest hover:text-industrial-orange transition-all">Servicios</a>
+            <a href="servicios.html#contacto" class="text-industrial-navy font-bold text-[10px] uppercase tracking-widest hover:text-industrial-orange transition-all">Contacto</a>
+        </nav>
+    </div>
+</footer>
+<script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+<style>
+        @keyframes spin-slow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        @keyframes spin-reverse-slow {
+            from { transform: rotate(360deg); }
+            to { transform: rotate(0deg); }
+        }
+        .animate-spin-slow {
+            animation: spin-slow 15s linear infinite;
+        }
+        .animate-spin-reverse-slow {
+            animation: spin-reverse-slow 20s linear infinite;
+        }
+    </style>
+</body></html>
